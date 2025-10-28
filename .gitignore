@@ -1,0 +1,122 @@
+# WooCommerce Gateways - Pakistan - Public Repository
+# This .gitignore ensures private plugin code is not committed
+
+# CRITICAL: Never commit the actual plugin source code
+/wc-gateways-pk/
+*.zip
+release/
+
+# Plugin files (source code is proprietary)
+*.php
+!demo/*.php
+!docs/*.php
+
+# Merchant credentials and secrets
+.env
+.env.*
+wp-config.php
+*-config.php
+
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-content/
+!wp-content/plugins/
+
+# Build artifacts
+node_modules/
+vendor/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.buildpath
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Database dumps
+*.sql
+*.sqlite
+
+# Compressed files (except demo archives)
+*.tar
+*.tar.gz
+*.rar
+*.7z
+!demo/*.zip
+!demo/*.tar.gz
+
+# Private notes and drafts
+/private/
+/drafts/
+notes.md
+TODO.md
+PRIVATE.md
+
+# Test files
+/tests/
+/test/
+phpunit.xml
+.phpunit.result.cache
+
+# Coverage reports
+/coverage/
+*.coverage
+
+# Composer
+composer.phar
+composer.lock
+
+# NPM
+package-lock.json
+yarn.lock
+
+# Certificates and keys
+*.pem
+*.key
+*.cert
+*.crt
+*.csr
+*.p12
+*.pfx
+
+# Backup files
+backup/
+backups/
+*.backup
+
+# Logs
+logs/
+*.log
+
+# Local environment
+.vagrant/
+Vagrantfile.local
+
+# Distribution files (keep only documentation)
+/dist/
+/build/
+
